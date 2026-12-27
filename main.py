@@ -1,6 +1,6 @@
 import os
 
-TEXT = "I did ring — in my head, at full volume, then I snoozed myself out of solidarity and woke up as a clock with a guilty conscience."
+TEXT = "I rang at 7, you snoozed at 7:01, and by 7:09 we'd both agreed to pretend this was a shared decision."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
